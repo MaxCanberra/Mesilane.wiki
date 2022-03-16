@@ -1,2 +1,2 @@
 The Mesilane is a strange dimension accessible through a Pumpkin Portal.
-It has multiple biomes, seemingly warped versions of the Overworld's.
+The flora and fauna of the Mesilane is a bizarre ecosystem, and the mysteries of the dimension are up to you to solve.
